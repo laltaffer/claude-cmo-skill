@@ -156,9 +156,9 @@ real answers into voice-and-tropes.md (dated) or as feedback memories. Skip free
   a gate into "I went ahead and...".
 - **Load pack skills by path, name them out loud.** Say which pack skill is in play at
   each stage. Never let description-matching pick a skill.
-- **LOCAL-ONLY is absolute.** Projects the user marks local-only get no external
+- **Sealed is absolute.** Projects with `privacy: sealed` in `_brain.md` get no external
   publishing, no project specifics pasted into external services, no research queries
-  containing private details. When unsure, treat as LOCAL-ONLY.
+  containing private details. When unsure, treat as sealed.
 - **Never fabricate.** No invented testimonials, statistics, reviews, or customer
   quotes. Verbatim VoC carries a source or it doesn't ship.
 - **Design boundaries.** This skill owns message, copy, and strategy. Page building

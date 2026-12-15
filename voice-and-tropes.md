@@ -78,8 +78,7 @@ them in anything written for the owner), not a correction of a measured Claude b
 
 Marketing assets have an "AI look" as recognizable as the prose tells: purple-to-blue
 gradients, glow effects on dark, Inter-everywhere, three identical benefit cards,
-generic 3D blobs/orbs, sparkle iconography. Flag it, then route to your design skills —
-visual craft is their jurisdiction.
+generic 3D blobs/orbs, sparkle iconography. Flag it, then route to your design skills: visual craft is their jurisdiction.
 
 ## Voice rules — what to do instead
 
@@ -122,6 +121,17 @@ rules that belong (edit these to yours):
   is not the problem in the story.
 
 ## Changelog
+
+- **2026-12-15** Fresh sweep (personal portfolio REVIEW). tropes.fyi (fetched 2026-12-15)
+  flags these as new since the 10-04 fetch: preamble (announce-then-answer), belaboring
+  the unnecessary, quotable one-liners, forced figurative language, appeal to
+  familiarity, "where it actually lives". Unicode arrows are now flagged fading.
+  **Compulsive counting** (stating the count before the content: "fits in three
+  sentences", "Eight principles do three jobs", "Four permissions, and why.") was seen in
+  the copy and is flagged new on tropes.fyi: two sources, logged as watch. Write the
+  content and let the reader count. Reverse direction: coverage of Graphite's October
+  study (Decrypt, Gizmodo) says em dashes and "delve" have faded as tells while contrast
+  constructions persist, so the dash scrub stays house style, not detection.
 
 - **2026-10-04** Fresh sweep (pack reconciliation, no draft in hand). **Catalog moved.**
   The pack's copywriting 2.1.0 shipped `references/ai-tells.md`, which carries every Hard

@@ -23,10 +23,11 @@ snapshot and say so.
 
 **1. Mechanical checks.** Run them as commands and report counts, never impressions.
 
-- Em and en dashes, counted. Claude uses more of them than human writers do (changelog
-  2026-08-31), so drafts from this pipeline ship with none unless the project's
-  context doc says otherwise. On copy the human wrote himself, count and report; the
-  call is his.
+- Em and en dashes, counted. House style ([voice-and-tropes.md](voice-and-tropes.md)):
+  drafts from this pipeline ship with none. The project's context doc can override
+  that only for copy in a brand's own voice; copy in the user's voice never ships an
+  em dash. En dashes in numeric ranges are typography, not hits. On copy the human
+  wrote himself, count and report; the call is his.
 - The avoid list: every word in the context doc's "Words to avoid" plus the hard-ban
   vocabulary in [voice-and-tropes.md](voice-and-tropes.md). Hits with line numbers.
 - Placeholders and generic names: lorem, TBD, bracketed stubs, "Jane Smith", "Acme".
