@@ -111,13 +111,12 @@ engagement with no baseline can never prove it worked.
   see it, it's unknown, not broken.
 - **Tracking is the precondition.** If conversion tracking is wrong, nothing downstream
   is readable and every optimization is guesswork dressed as expertise. Fix it (pack
-  `ads` → `references/conversion-tracking.md`) or stop. Operating an account with broken
+  `conversion-tracking`) or stop. Operating an account with broken
   tracking and reporting on it is the single fastest way to lose a client honestly.
 
-**Artifact:** a standing engagement record, one directory per client, kept outside any
-project repo — access and who granted it, the baseline audit with its coverage score,
-the authority tier agreement, and an append-only change log. It's an ongoing
-responsibility rather than a project: it has no completion date.
+**Artifact:** a standing engagement record, kept in that client's project: access and
+who granted it, the baseline audit with its coverage score, the authority tier
+agreement, and an append-only change log. It has no completion date.
 
 
 ---
